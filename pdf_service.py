@@ -1,5 +1,5 @@
 from flask import Flask, request, jsonify
-from fitz import *  # PyMuPDF
+import fitz
 import os
 import tempfile
 
